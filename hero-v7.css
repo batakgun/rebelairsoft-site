@@ -1,0 +1,40 @@
+/* The four-faction tableau stays intact; typography lives in its own dark space. */
+.hero.identity-slide .hero-art{opacity:1}
+@media(min-width:1001px){
+ .hero-art{justify-content:flex-end}
+ .hero-art picture{width:88%;flex:none}
+ .hero-art:after{background:linear-gradient(90deg,#080c0e 0%,#080c0ee8 19%,#080c0e3d 35%,transparent 48%),linear-gradient(0deg,#080c0e,transparent 20%,transparent 88%,#080c0e55)}
+ .hero-copy{max-width:34%;padding-top:26px;padding-bottom:26px}
+ .hero-copy h1,.hero.identity-slide .hero-copy h1{font-size:clamp(72px,6.4vw,112px);line-height:.98;max-width:100%}
+ .hero-copy h1>span{font-size:.48em;line-height:1.1}
+ .hero-copy .hero-description{font-size:18px;line-height:1.45;margin-top:24px;margin-bottom:24px}
+ .hero-copy .hero-actions{display:grid;grid-template-columns:1fr;width:min(100%,330px);gap:10px}
+ .hero-copy .hero-actions .button{min-height:48px;padding:14px 20px;justify-content:space-between}
+ .hero-metadata{gap:16px;margin-top:25px}
+ .hero-metadata>div{padding-right:16px}
+ .hero-metadata span{font-size:8px;letter-spacing:.5px}
+ .hero-metadata strong{font-size:11px;letter-spacing:.4px}
+}
+@media(min-width:601px) and (max-width:1000px){
+ .hero{display:flex;flex-direction:column;height:auto;min-height:0;overflow:hidden}
+ .hero-inner,.hero-copy{display:contents}
+ .hero-topline,.hero-grid{display:none}
+ .hero-copy>.kicker{order:1;width:88%;margin:32px auto 20px}
+ .hero-copy>h1,.hero.identity-slide .hero-copy>h1{order:2;width:88%;margin:0 auto;font-size:90px;max-width:none}
+ .hero-copy>.hero-description{order:3;width:88%;margin:24px auto;font-size:20px}
+ .hero-art{order:4;position:relative;inset:auto;width:100%;height:auto;z-index:0;opacity:1}
+ .hero-art picture{height:auto}
+ .hero-art picture>img{height:auto;object-fit:contain;animation:none;padding:0;filter:none}
+ .hero-art:after{background:linear-gradient(0deg,#080c0e,transparent 8%,transparent 94%,#080c0e55)}
+ .hero-copy>.hero-actions{order:5;width:88%;margin:24px auto 0}
+ .hero-copy>.hero-metadata{order:6;width:88%;margin:24px auto 0}
+ .hero-foot{order:7;width:88%;margin:24px auto 0;padding:22px 0}
+}
+@media(max-width:600px){
+ .hero-art picture>img{aspect-ratio:3/4}
+ .hero.identity-slide .hero-copy>h1{font-size:clamp(57px,16vw,86px)}
+}
+@media(prefers-reduced-motion:no-preference) and (min-width:1001px){
+ .hero-art picture>img{animation:hero-tableau-drift 22s ease-in-out infinite alternate;transform-origin:65% 50%}
+ @keyframes hero-tableau-drift{from{transform:scale(1)}to{transform:scale(1.018)}}
+}

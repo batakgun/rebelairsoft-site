@@ -1,0 +1,161 @@
+/* Başvuru formu: tüzük dosya düzeni üzerine soru alanları */
+.application .form-section { padding: 20px 22px 24px; scroll-margin-top: 110px; }
+
+.q-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 20px;
+}
+.q, .q-choice { display: grid; align-content: start; gap: 8px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.q-wide, .q-choice { grid-column: 1 / -1; }
+
+.q > label, .q-choice > legend {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  padding: 0;
+  color: var(--ink);
+  font: 600 14.5px/1.4 var(--font);
+}
+.q b, .q-choice legend b { font: 600 11px/2 var(--mono, monospace); color: var(--red); }
+.q-choice legend em {
+  display: block;
+  font: 10.5px/1.6 var(--mono, monospace);
+  font-style: normal;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.q small, .q-choice > small {
+  margin-left: 30px;
+  font: 11.5px/1.5 var(--mono, monospace);
+  color: var(--dim);
+}
+
+.application :is(input:not([type="radio"], [type="checkbox"]), select, textarea) {
+  width: calc(100% - 30px);
+  margin-left: 30px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: #050505;
+  color: var(--ink);
+  font: 15px/1.5 var(--font);
+  color-scheme: dark;
+  transition: border-color .18s ease-out, background .18s ease-out;
+}
+.application textarea { resize: vertical; min-height: 92px; }
+.application :is(input, select, textarea):hover { border-color: #e2ddd666; }
+.application :is(input, select, textarea):focus-visible { outline: none; border-color: var(--red); background: #0d0909; }
+.application [aria-invalid="true"],
+.application .q-choice[aria-invalid="true"] .q-options label { border-color: var(--red) !important; }
+
+/* seçenekler: düğme gibi */
+.q-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-left: 30px;
+}
+.q-options label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 8px 12px;
+  border: 1px solid var(--rule);
+  background: #050505;
+  color: var(--dim);
+  font: 600 13.5px/1.3 var(--font);
+  cursor: pointer;
+  transition: border-color .18s ease-out, color .18s ease-out, background .18s ease-out;
+}
+.q-options input {
+  flex: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  border: 1px solid #e2ddd680;
+  background: transparent;
+  display: grid;
+  place-items: center;
+}
+.q-options input[type="radio"] { border-radius: 50%; }
+.q-options input:checked { border-color: var(--red); background: var(--red); box-shadow: inset 0 0 0 3px #050505; }
+.q-options label:hover { border-color: #e2ddd666; color: var(--ink); }
+.q-options label:has(input:checked) { border-color: var(--red); background: #dc47421a; color: var(--ink); }
+.q-options label:has(input:focus-visible) { outline: 1px solid var(--red); outline-offset: 2px; }
+
+/* ilerleme */
+.form-progress { height: 3px; background: var(--rule); }
+.form-progress span { display: block; width: var(--done, 0%); height: 100%; background: var(--red); transition: width .3s ease-out; }
+.application .form-progress-text { margin: -6px 0 0; font: 11px var(--mono, monospace); letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
+.application .charter-aside { margin: 0; font: 12px/1.6 var(--mono, monospace); color: var(--dim); }
+.charter-aside a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 3px; }
+
+/* onay ve gönder */
+.application .consent {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 14px;
+  color: var(--ink);
+  font: 14px/1.55 var(--font);
+  cursor: pointer;
+}
+.application .consent input { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--red); }
+.form-submit {
+  width: min(100%, 340px);
+  margin-top: 8px;
+  border: 0;
+  cursor: pointer;
+}
+.form-submit:disabled { opacity: .6; cursor: progress; }
+.application .form-status {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  font: 14px/1.55 var(--font);
+}
+.form-status[data-state="error"] { border-color: var(--red); background: #dc474214; }
+.form-status[data-state="success"] { border-color: var(--mint, #dc4742); background: #dc474212; }
+
+@media (max-width: 1100px) {
+  .q-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .application .form-section { padding: 16px; }
+  .q-grid { grid-template-columns: minmax(0, 1fr); }
+  .q > label, .q-choice > legend { grid-template-columns: 26px minmax(0, 1fr); }
+  .application :is(input:not([type="radio"], [type="checkbox"]), select, textarea),
+  .q-options, .q small, .q-choice > small { width: auto; margin-left: 0; }
+  .application :is(input:not([type="radio"], [type="checkbox"]), select, textarea) { width: 100%; }
+  .application .charter-index .form-progress,
+  .application .charter-index .form-progress-text { display: none; }
+}
+
+/* tüzük düzeninden gelenleri forma uyarla */
+.application .kit-head { display: block; }
+.kit-sheet .form-section h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 18px;
+  font-size: clamp(20px, 2vw, 26px);
+  letter-spacing: .1em;
+}
+.form-section h2 b { font: 600 12px var(--mono, monospace); color: var(--red); letter-spacing: .1em; }
+.application .charter-index .charter-aside a {
+  display: inline;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  font: inherit;
+}
+.application .charter-index .charter-aside a:hover { padding: 0; }
+
+/* Telegram başvuru: süreç altındaki buton */
+.recruit-cta { display: inline-flex; justify-content: space-between; gap: 32px; min-width: min(100%, 300px); margin-top: 18px; }

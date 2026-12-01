@@ -1,0 +1,206 @@
+/* Rebel's color and media choices sit above the shared RAID layout. */
+@font-face {
+  font-family: "Rebel Wordmark";
+  src: url("assets/rebel-wordmark.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --black: #000000;
+  --panel: #141414;
+  --white: #f5f4f5;
+  --silver: #b8b8b8;
+  --quiet: #9b9b9b;
+  --mint: #dc4742;
+  --hairline: #f5f4f52b;
+}
+
+#site-header, #site-footer { background: var(--black); }
+#site-header { border-color: var(--hairline); }
+.navigation nav a { color: var(--silver); }
+.navigation nav a:hover { color: var(--white); }
+.navigation > .membership-nav { display: flex; gap: clamp(18px, 3vw, 36px); position: static; padding: 0; background: none; border: 0; box-shadow: none; }
+.navigation > .membership-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; }
+.navigation > .membership-nav a::after { bottom: 5px; right: 0; width: auto; height: 1px; transition: transform 180ms ease-out; }
+.navigation > .membership-nav a:where(:hover, :focus-visible)::after { transform: scaleX(1); }
+#site-header a:focus-visible, #site-footer a:focus-visible { outline: 1px solid var(--mint); outline-offset: 5px; }
+
+.wordmark.rebel-wordmark {
+  font-family: "Rebel Wordmark", Oswald, sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  /* orijinal logodaki gibi harf araları açık */
+  letter-spacing: .05em;
+  margin-right: -.05em;
+  font-kerning: normal;
+  color: #fff;
+  background: #000;
+}
+
+.rebel-footer.footer-grid { display: flex; align-items: center; justify-content: flex-end; padding-block: 8px; }
+.rebel-footer .footer-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  font: 600 13px var(--display);
+  letter-spacing: .08em;
+  color: var(--silver);
+}
+.rebel-footer .footer-contact::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  background: linear-gradient(135deg, transparent 43%, currentColor 44% 52%, transparent 53%);
+  transition: transform 180ms ease-out;
+}
+.rebel-footer .footer-contact:hover { color: var(--white); }
+.rebel-footer .footer-contact:hover::after { transform: translate(1px, -1px); }
+
+body[data-page="home"] { min-height: 100svh; display: flex; flex-direction: column; }
+body[data-page="home"] > #main { display: flex; flex: 1; flex-direction: column; }
+
+.hero.editorial-hero.rebel-opening {
+  display: grid;
+  flex: 1;
+  grid-template-areas: "opening";
+  grid-template-rows: minmax(clamp(28rem, 48vw, 44rem), auto);
+  background: var(--black);
+  isolation: isolate;
+}
+
+.rebel-opening .opening-screen {
+  grid-area: opening;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  border: 0;
+}
+
+.rebel-opening .opening-screen video {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.rebel-opening .opening-screen::after {
+  background: linear-gradient(180deg, #00000025, transparent 25%, transparent 68%, #000000a6);
+  pointer-events: none;
+}
+
+.rebel-application.film-section { align-items: start; border-top: 0; padding-block: clamp(64px, 8vw, 120px); }
+.rebel-application .film-copy h1 {
+  font-size: clamp(48px, 8vw, 94px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -.035em;
+}
+.rebel-application .film-copy h1 > span { color: var(--silver); }
+.rebel-application .equipment-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 10px;
+  color: var(--white);
+  text-decoration: underline;
+  text-decoration-color: var(--hairline);
+  text-underline-offset: .3em;
+}
+.rebel-application .equipment-link:hover { text-decoration-color: var(--mint); }
+.rebel-application .application-frame {
+  width: 100%;
+  max-width: none;
+  padding: clamp(18px, 3vw, 42px);
+  border-color: var(--hairline);
+  background: var(--panel);
+}
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.form-grid label { display: grid; gap: 6px; align-content: start; font-weight: 600; }
+.form-grid .full-field { grid-column: 1 / -1; }
+.form-grid input, .form-grid select, .form-grid textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 8px 10px;
+  font: inherit;
+  color: var(--white);
+  background: var(--black);
+  border: 1px solid #f5f4f560;
+  border-radius: 0;
+  color-scheme: dark;
+  caret-color: var(--mint);
+}
+.form-grid textarea { resize: vertical; }
+.form-grid :is(input, select, textarea):focus-visible { border-color: var(--mint); outline: 1px solid var(--mint); outline-offset: 3px; }
+.form-grid [aria-invalid="true"] { border-color: #ffaf9c; }
+.field-hint { color: var(--silver); font-size: .9rem; font-weight: 400; }
+.consent { display: flex; align-items: flex-start; gap: 10px; margin-block: 18px; color: var(--silver); }
+.consent input { width: 17px; height: 17px; margin: .26em 0 0; flex: none; accent-color: var(--mint); }
+.rebel-application button:disabled { opacity: .7; cursor: wait; }
+.form-status { border-top: 1px solid var(--hairline); margin: 16px 0 0; padding-top: 12px; color: var(--mint); }
+.form-status[data-state="error"] { color: #ffaf9c; }
+
+.inbox { max-width: 52rem; padding-block: 3rem; }
+.inbox h1 { margin-block: 1rem .5rem; font-size: clamp(3rem, 8vw, 5rem); }
+.inbox > a { color: var(--mint); }
+.inbox-entry { margin-top: 1.2rem; padding-block: 1rem; border-top: 1px solid var(--hairline); overflow-wrap: anywhere; }
+.inbox-entry header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+.inbox-entry h2 { font-size: 1.65rem; }
+.inbox-entry time { color: var(--silver); }
+.inbox-message { margin-top: .75rem; color: var(--white); white-space: pre-wrap; }
+
+@media (min-width: 901px) {
+  .rebel-application.film-section { grid-template-columns: minmax(0, .85fr) minmax(360px, 1.15fr); }
+}
+
+@media (max-width: 600px) {
+  .hero.editorial-hero.rebel-opening { grid-template-rows: minmax(clamp(28rem, 65svh, 35rem), auto); }
+  .rebel-application .form-grid { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navigation > .membership-nav a::after, .rebel-footer .footer-contact::after { transition: none; }
+}
+
+/* Dil değişimi */
+html.i18n-pending body { visibility: hidden; }
+.lang-switch { display: inline-flex; align-items: center; margin-left: clamp(4px, 1vw, 12px); border: 1px solid var(--hairline); }
+.lang-switch button {
+  min-width: 34px;
+  min-height: 30px;
+  padding: 0 8px;
+  border: 0;
+  background: none;
+  color: var(--quiet);
+  font: 600 11px/1 var(--display, Oswald, sans-serif);
+  letter-spacing: .12em;
+  cursor: pointer;
+}
+.lang-switch button + button { border-left: 1px solid var(--hairline); }
+.lang-switch button:hover { color: var(--white); }
+.lang-switch button[aria-pressed="true"] { background: var(--white); color: #000; }
+.lang-switch button:focus-visible { outline: 1px solid var(--mint); outline-offset: 2px; }
+@media (max-width: 520px) {
+  .navigation > .membership-nav { gap: 10px; }
+  .navigation > .membership-nav a { font-size: 11px; letter-spacing: .04em; }
+  /* dar ekranda yalnız diğer dil görünür: tek dokunuşla geçiş */
+  .lang-switch { margin-left: 0; }
+  .lang-switch button[aria-pressed="true"] { display: none; }
+  .lang-switch button + button { border-left: 0; }
+  .lang-switch button { min-width: 30px; padding: 0 6px; }
+}
+
+/* üst bant: masaüstünde daha yüksek, logo daha büyük (basık durmasın) */
+@media (min-width: 761px) {
+  .navigation { height: 108px; }
+  .wordmark.rebel-wordmark { font-size: 64px; }
+}
