@@ -6,9 +6,10 @@
     'İçeriğe geç': 'Skip to content',
     'Rebel Airsoft ana sayfa': 'Rebel Airsoft home',
     'Ana menü': 'Main menu',
-    'EKİPMAN': 'GEAR',
+    'EKİPMAN': 'LOADOUT',
     'LOADOUT': 'LOADOUT',
     'TÜZÜK': 'CHARTER',
+    'KURALLAR': 'RULES',
     'BAŞVURU': 'APPLY',
     'Milsim': 'Milsim',
     'İzmir': 'Izmir',
@@ -411,6 +412,15 @@
     'NVG montajı': 'NVG mount',
     'Yan ray': 'Side rail',
     'Dörtlü gece görüşü': 'Quad night vision',
+
+    'Ekipman · Rebel Airsoft': 'Loadout · Rebel Airsoft',
+    'Takım Kuralları · Rebel Airsoft': 'Team Rules · Rebel Airsoft',
+    'Rebel Airsoft takım kuralları: davranış, saha, kaptanlar ve yaptırımlar.': 'Rebel Airsoft team rules: conduct, field, captains and sanctions.',
+    'KURALLARI.': 'RULES.',
+    'Kural bölümleri': 'Rule sections',
+    'Kaptanlar, bu kurallarda yazmayan durumlarda ve kuralların uygulanmasında her zaman inisiyatif kullanabilir.': 'Captains may use their discretion at any time, in situations these rules do not cover and in applying them.',
+    'Takım kuralları': 'Team rules',
+    'takım kurallarını': 'team rules',
 
     // betiklerin ürettiği metinler
     'cevaplandı': 'answered',
