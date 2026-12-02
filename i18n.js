@@ -425,6 +425,16 @@
     'Keskin nişancı seti': 'Sniper set',
     'Ghillie · Keskin nişancı seti': 'Ghillie · Sniper set',
 
+    'Tracer ünitesi': 'Tracer unit',
+    'Gece oyunları için, UV boncukla': 'For night games, with UV glow BBs',
+
+    'Takım üniformaları': 'Team uniforms',
+    'Takım üniformalarından biri': 'One of the team uniforms',
+    'zorunlu ekipmanı ve takım üniformasını eksiksiz bulundurmak.': 'and the team uniform.',
+
+    'Sahada geçen hafta': 'Weeks on the field',
+    'Büyük etkinlikte başarı': 'Major event successes',
+
     // betiklerin ürettiği metinler
     'cevaplandı': 'answered',
     'alan eksik. İşaretli soruları tamamlayın.': 'answers missing. Complete the highlighted questions.',

@@ -274,3 +274,41 @@
   .team-op { align-self: stretch; margin: -70px -90px -10px -20px; min-height: 560px; }
   .team-op img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 50% 18%; }
 }
+
+/* akış efektleri (başvuru sürecindeki gibi): sinyal yukarıdan aşağı akar, noktalar sırayla yanar */
+.team-timeline::after {
+  content: ""; position: absolute; left: 62px; top: 8px; bottom: 8px; width: 1px;
+  background: linear-gradient(180deg, transparent 0 40%, var(--red) 50%, transparent 60% 100%) 0 0 / 100% 300%;
+  animation: team-flow-v 5s linear infinite;
+}
+.team-timeline li::before { z-index: 1; animation: team-dot 5s ease-out infinite; }
+.team-timeline li:nth-child(2)::before { animation-delay: .9s; }
+.team-timeline li:nth-child(3)::before { animation-delay: 1.8s; }
+.team-timeline li:nth-child(4)::before { animation-delay: 2.7s; }
+.team-timeline li:nth-child(5)::before { animation-delay: 3.6s; }
+@keyframes team-flow-v { 0% { background-position: 0 100%; } 80%, 100% { background-position: 0 0; } }
+@keyframes team-dot {
+  0% { box-shadow: 0 0 0 0 #dc474299; background: var(--red); }
+  20% { box-shadow: 0 0 0 7px #dc474200; }
+  30%, 100% { box-shadow: none; }
+}
+
+.team-chain li + li::before {
+  background: linear-gradient(180deg, #e2ddd633 0 35%, var(--red) 50%, #e2ddd633 65% 100%) 0 0 / 100% 300%;
+  animation: team-flow-v2 3s linear infinite;
+}
+.team-chain li + li::after {
+  content: ""; position: absolute; left: calc(50% - 4px); top: -7px;
+  border-inline: 4.5px solid transparent; border-top: 6px solid var(--red);
+}
+.team-chain li:nth-child(3)::before { animation-delay: 1.5s; }
+.team-chain li { animation: team-box 3s ease-out infinite; }
+.team-chain li:nth-child(2) { animation-delay: .75s; }
+.team-chain li:nth-child(3) { animation-delay: 2.25s; }
+.team-chain li:nth-child(1) { animation: none; }
+@keyframes team-flow-v2 { 0% { background-position: 0 100%; } 50%, 100% { background-position: 0 0; } }
+@keyframes team-box { 0% { border-color: #dc4742aa; } 30%, 100% { border-color: var(--rule); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .team-timeline::after, .team-timeline li::before, .team-chain li, .team-chain li + li::before { animation: none !important; }
+}

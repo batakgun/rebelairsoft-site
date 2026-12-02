@@ -264,3 +264,14 @@
   .charter-steps b, .charter-steps li::after { animation: none !important; }
   .charter-steps li::after { background: var(--red) !important; }
 }
+
+/* yaptırım kademeleri: soldan sağa ağırlaşan tarama çizgisi */
+.charter-ladder { position: relative; }
+.charter-ladder::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px;
+  background: linear-gradient(90deg, transparent 0 40%, var(--red) 50%, transparent 60% 100%) 0 0 / 300% 100%;
+  animation: ladder-sweep 4s ease-in infinite;
+}
+@keyframes ladder-sweep { 0% { background-position: 100% 0; } 70%, 100% { background-position: 0 0; } }
+@media (max-width: 760px) { .charter-ladder::after { display: none; } }
+@media (prefers-reduced-motion: reduce) { .charter-ladder::after { animation: none; display: none; } }
