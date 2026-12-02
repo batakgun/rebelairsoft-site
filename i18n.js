@@ -411,7 +411,7 @@
     'Kask kabuğu': 'Helmet shell',
     'NVG montajı': 'NVG mount',
     'Yan ray': 'Side rail',
-    'Dörtlü gece görüşü': 'Quad night vision',
+    'Gece görüşü': 'Night vision',
 
     'Ekipman · Rebel Airsoft': 'Loadout · Rebel Airsoft',
     'Takım Kuralları · Rebel Airsoft': 'Team Rules · Rebel Airsoft',
@@ -421,6 +421,9 @@
     'Kaptanlar, bu kurallarda yazmayan durumlarda ve kuralların uygulanmasında her zaman inisiyatif kullanabilir.': 'Captains may use their discretion at any time, in situations these rules do not cover and in applying them.',
     'Takım kuralları': 'Team rules',
     'takım kurallarını': 'team rules',
+
+    'Keskin nişancı seti': 'Sniper set',
+    'Ghillie · Keskin nişancı seti': 'Ghillie · Sniper set',
 
     // betiklerin ürettiği metinler
     'cevaplandı': 'answered',

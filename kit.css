@@ -492,3 +492,11 @@
 .kit-callouts .co-2 { --x: 46%; --y: 37%; }
 .kit-callouts .co-3 { --x: 77%; --y: 40%; }
 .kit-callouts .co-4 { --x: 18%; --y: 68%; }
+
+/* masaüstü: sol sütun sağ sütunla aynı yerde bitsin; desen şeritleri kalan boşluğu doldurur */
+@media (min-width: 1101px) {
+  .kit-left { display: flex; flex-direction: column; }
+  .kit-left .kit-camo { flex: 1; display: flex; flex-direction: column; }
+  .kit-left .kit-camo ul { flex: 1; grid-auto-rows: minmax(66px, 1fr); }
+  .kit-left .kit-camo li, .kit-left .kit-camo-band { height: 100%; }
+}
