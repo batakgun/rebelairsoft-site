@@ -24,3 +24,17 @@ if (zoom) {
   zoom.querySelector('.kit-zoom-close').addEventListener('click', () => zoom.close());
   zoom.addEventListener('click', (event) => { if (event.target === zoom) zoom.close(); });
 }
+
+// Ekipman listesi görünür olunca zorunlu parçaların ikonları yukarıdan aşağı bir kez tek tek yanar.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  const list = document.querySelector('.kit-right');
+  const icons = [...document.querySelectorAll('.kit-items li:has(.tag-req) .kit-ico')];
+  if (list && icons.length) {
+    const io = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      icons.forEach((ico, i) => { ico.style.animationDelay = `${i * 140}ms`; ico.classList.add('is-check'); });
+    }, { threshold: .25 });
+    io.observe(list);
+  }
+}
