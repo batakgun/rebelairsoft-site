@@ -7,6 +7,7 @@
     'Rebel Airsoft ana sayfa': 'Rebel Airsoft home',
     'Ana menü': 'Main menu',
     'EKİPMAN': 'GEAR',
+    'LOADOUT': 'LOADOUT',
     'TÜZÜK': 'CHARTER',
     'BAŞVURU': 'APPLY',
     'Milsim': 'Milsim',
@@ -17,6 +18,7 @@
 
     // ekipman
     'Operatör Kiti · Rebel Airsoft': 'Operator Kit · Rebel Airsoft',
+    'Loadout · Rebel Airsoft': 'Loadout · Rebel Airsoft',
     'Rebel Airsoft operatör kiti: sahaya çıkmadan önce gereken ekipmanlar ve takım kamuflaj setleri.': 'Rebel Airsoft operator kit: the gear required on the field and the team camouflage sets.',
     'Dosya RB-KIT-01': 'File RB-KIT-01',
     'Saha yönergesi · Rev. 12/2026': 'Field directive · Rev. 12/2026',
@@ -404,6 +406,11 @@
     'Kaptanlar, başvuruların değerlendirilmesinde ve şartların uygulanmasında inisiyatif kullanabilir.': 'The captains may use their discretion in assessing applications and applying the requirements.',
 
     'Görevini yerine getirmeyen tim lideri veya oyuncu, kaptanların kararıyla görevinden alınır.': 'A team leader or player who fails in their duties is removed from that role by the captains’ decision.',
+
+    'Kask kabuğu': 'Helmet shell',
+    'NVG montajı': 'NVG mount',
+    'Yan ray': 'Side rail',
+    'Dörtlü gece görüşü': 'Quad night vision',
 
     // betiklerin ürettiği metinler
     'cevaplandı': 'answered',

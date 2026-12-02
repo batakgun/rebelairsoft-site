@@ -201,3 +201,66 @@
   .charter-mask { order: -1; width: min(78%, 300px); justify-self: center; margin: -6px 0 -10px; }
 }
 
+
+/* süreç akışı: adımlar arası ok + soldan sağa akan sinyal; numaralar sırayla yanar */
+.charter-steps { gap: 30px; }
+.charter-steps li:not(:last-child)::after {
+  top: 28px;
+  right: -27px;
+  width: 20px;
+  height: 2px;
+  background: linear-gradient(90deg, #dc474233 0 35%, var(--red) 50%, #dc474233 65% 100%) 0 0 / 300% 100%;
+  animation: step-flow 4s linear infinite;
+}
+.charter-steps li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  right: -29px;
+  border-left: 7px solid var(--red);
+  border-block: 5px solid transparent;
+}
+.charter-steps b { transition: background .2s; animation: step-lit 4s ease-out infinite; }
+.charter-steps li:nth-child(2) b, .charter-steps li:nth-child(1)::after { animation-delay: 1s; }
+.charter-steps li:nth-child(3) b, .charter-steps li:nth-child(2)::after { animation-delay: 2s; }
+.charter-steps li:nth-child(4) b, .charter-steps li:nth-child(3)::after { animation-delay: 3s; }
+.charter-steps li:nth-child(1)::after { animation-delay: .5s; }
+.charter-steps li:nth-child(2)::after { animation-delay: 1.5s; }
+.charter-steps li:nth-child(3)::after { animation-delay: 2.5s; }
+.charter-steps li:last-child { border-color: #dc474266; }
+@keyframes step-flow {
+  0% { background-position: 100% 0; }
+  12.5%, 100% { background-position: 0 0; }
+}
+@keyframes step-lit {
+  0% { background: var(--red); box-shadow: 0 0 0 0 #dc474299; }
+  18% { background: transparent; box-shadow: 0 0 0 8px #dc474200; }
+  100% { background: transparent; box-shadow: none; }
+}
+@media (max-width: 1000px) {
+  .charter-steps li:not(:last-child)::after, .charter-steps li:not(:last-child)::before { display: block; }
+  .charter-steps li:nth-child(2)::after, .charter-steps li:nth-child(2)::before { display: none; }
+}
+@media (max-width: 760px) {
+  .charter-steps { gap: 26px; }
+  .charter-steps li:not(:last-child)::after {
+    top: auto; right: auto; bottom: -24px; left: 28px;
+    width: 2px; height: 18px;
+    background: linear-gradient(180deg, #dc474233 0 35%, var(--red) 50%, #dc474233 65% 100%) 0 0 / 100% 300%;
+    animation-name: step-flow-v;
+  }
+  .charter-steps li:not(:last-child)::before {
+    top: auto; right: auto; bottom: -27px; left: 24px;
+    border-left: 5px solid transparent; border-right: 5px solid transparent;
+    border-top: 7px solid var(--red); border-bottom: 0;
+  }
+  .charter-steps li:nth-child(2)::after, .charter-steps li:nth-child(2)::before { display: block; }
+}
+@keyframes step-flow-v {
+  0% { background-position: 0 100%; }
+  12.5%, 100% { background-position: 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .charter-steps b, .charter-steps li::after { animation: none !important; }
+  .charter-steps li::after { background: var(--red) !important; }
+}

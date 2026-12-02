@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
   <meta name="description" content="Rebel Airsoft operatör kiti: sahaya çıkmadan önce gereken ekipmanlar ve takım kamuflaj setleri.">
-  <title>Operatör Kiti · Rebel Airsoft</title>
+  <title>Loadout · Rebel Airsoft</title>
   <script src="i18n.js"></script>
+  <script src="glitch.js" defer></script>
   <link rel="stylesheet" href="raid.css">
   <link rel="stylesheet" href="refinement-v8.css">
   <link rel="stylesheet" href="editorial-v11.css">
@@ -20,7 +21,7 @@
   <header id="site-header">
     <div class="navigation">
       <a class="wordmark rebel-wordmark" href="index.html" aria-label="Rebel Airsoft ana sayfa">REBEL</a>
-      <nav id="main-nav" class="membership-nav" aria-label="Ana menü"><a href="takim.html">TAKIM</a><a href="ekipman.html" aria-current="page">EKİPMAN</a><a href="tuzuk.html">TÜZÜK</a><a href="uyelik.html">BAŞVURU</a></nav>
+      <nav id="main-nav" class="membership-nav" aria-label="Ana menü"><a href="takim.html">TAKIM</a><a href="ekipman.html" aria-current="page">LOADOUT</a><a href="tuzuk.html">TÜZÜK</a><a href="uyelik.html">BAŞVURU</a></nav>
     </div>
   </header>
 
@@ -33,7 +34,7 @@
       </div>
 
       <header class="kit-head">
-        <h1 id="kit-title">OPERATÖR <span>KİTİ.</span></h1>
+        <h1 id="kit-title">LOAD<span>OUT.</span></h1>
         <p class="kit-sub">Ekipman standardı · Deneyimli operatörler için</p>
       </header>
 
@@ -66,14 +67,13 @@
 
           <figure class="kit-box kit-detail">
             <figcaption>Kafa detayı</figcaption>
-            <img src="assets/kit-head2.webp" width="440" height="440" alt="Dört tüplü gece görüş dürbünü takılı kaskın yakın çizimi" loading="lazy" decoding="async">
-            <ul>
-              <li>Ray’lı kask</li>
-              <li>NVG yuvası (gece)</li>
-              <li>Kapalı goggle</li>
-              <li>Alt yüz maskesi</li>
-              <li>Telsiz kulaklığı</li>
-            </ul>
+            <div class="kit-callouts">
+  <img src="assets/kit-head2.webp" width="440" height="440" alt="Dört tüplü gece görüş dürbünü takılı kaskın yakın çizimi" loading="lazy" decoding="async">
+              <span class="co co-r co-1"><b>Kask kabuğu</b></span>
+              <span class="co co-l co-2"><b>NVG montajı</b></span>
+              <span class="co co-r co-3"><b>Yan ray</b></span>
+              <span class="co co-l co-4"><b>Dörtlü gece görüşü</b></span>
+            </div>
           </figure>
 
           <section class="kit-box kit-camo" aria-labelledby="g-camo">
@@ -95,38 +95,38 @@
           <section class="kit-box" aria-labelledby="g-protect">
             <h2 id="g-protect">Koruma</h2>
             <ol class="kit-items">
-              <li data-item="1"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0v2H4zM4 16h6m4-5h5M12 8V5"/></svg><span>Kask<small>FAST tipi, yan ray’lı</small></span><em class="tag">Önerilen</em></li>
-              <li data-item="2"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18v5a3 3 0 0 1-3 3h-3l-3-3-3 3H6a3 3 0 0 1-3-3zM1 11h2m18 0h2"/></svg><span>Göz koruması<small>Kapalı goggle veya balistik gözlük, EN166 / ANSI Z87.1</small></span><em class="tag tag-req">Zorunlu</em></li>
-              <li data-item="3"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9c3-1.5 11-1.5 14 0v4c0 4-3.5 7-7 7s-7-3-7-7zM9 10v8m3-8.5v10m3-9.5v8M5 9 2 7m17 2 3-2"/></svg><span>Alt yüz koruması<small>Mesh maske veya kalın shemagh</small></span><em class="tag tag-req">Zorunlu</em></li>
+              <li data-item="1"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 16a8.5 8.5 0 0 1 17 0v1.5H17l-1-2.5H8l-1 2.5H3.5zM10.5 6.5h3V9h-3zM8.2 12.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0M12.6 12.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0M3.8 13h2.5m11.4 0h2.5"/></svg><span>Kask<small>FAST tipi, yan ray’lı</small></span><em class="tag">Önerilen</em></li>
+              <li data-item="2"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16a1 1 0 0 1 1 1v4.5a2.5 2.5 0 0 1-2.5 2.5H15l-1.5-2h-3L9 15H5.5A2.5 2.5 0 0 1 3 12.5V8a1 1 0 0 1 1-1zM1 9.5h2m18 0h2M6 9.5h3"/></svg><span>Göz koruması<small>Kapalı goggle veya balistik gözlük, EN166 / ANSI Z87.1</small></span><em class="tag tag-req">Zorunlu</em></li>
+              <li data-item="3"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9c2.5-1.2 5.3-1.8 8-1.8s5.5.6 8 1.8c0 6-3.5 10-8 10S4 15 4 9zM8 8.5V17m4-9.3V19m4-10.5V17M4.6 12.5h14.8M6.3 16h11.4M4 9 1.5 7.5M20 9l2.5-1.5"/></svg><span>Alt yüz koruması<small>Mesh maske veya kalın shemagh</small></span><em class="tag tag-req">Zorunlu</em></li>
             </ol>
           </section>
 
           <section class="kit-box" aria-labelledby="g-carry">
             <h2 id="g-carry">Taşıma</h2>
             <ol class="kit-items">
-              <li data-item="4"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l1 3h6l1-3 3 2v15H5V5zM5 12h14M9 15h6"/></svg><span>Plate carrier veya chest rig<small>Siyah, coyote ya da desene uygun</small></span><em class="tag tag-req">Zorunlu</em></li>
-              <li data-item="5"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v4l1.5 13h-6L9 7zM9 7h6M10 11h5"/></svg><span>Şarjör cepleri<small>En az 3 birincil şarjör</small></span><em class="tag tag-req">Zorunlu</em></li>
-              <li data-item="6"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h20v4H2zM10 8.5h4v7h-4zM5 10v4m14-4v4"/></svg><span>Bel kemeri ve tabanca kılıfı<small>Battle belt, dump pouch</small></span><em class="tag">Önerilen</em></li>
+              <li data-item="4"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v4m10-4v4M5 7h14v13H5zM7 7c1.5 2.2 8.5 2.2 10 0M2.5 12H5m14 0h2.5M7.5 13.5h2.5v5H7.5zm3.3 0h2.4v5h-2.4zm3.2 0h2.5v5H14z"/></svg><span>Plate carrier veya chest rig<small>Siyah, coyote ya da desene uygun</small></span><em class="tag tag-req">Zorunlu</em></li>
+              <li data-item="5"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h6v3c0 4.6 1.5 9 4 12.6L16.4 21h-5l.4-2C9.3 15 8 10.6 8 6zM8 6h6M8.7 10h5.6M10 14.2h5.8"/></svg><span>Şarjör cepleri<small>En az 3 birincil şarjör</small></span><em class="tag tag-req">Zorunlu</em></li>
+              <li data-item="6"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h20v6H2zM9 7.5h6v9H9zM11 12h2M5 9v6m14-6v6"/></svg><span>Bel kemeri ve tabanca kılıfı<small>Battle belt, dump pouch</small></span><em class="tag">Önerilen</em></li>
             </ol>
           </section>
 
           <section class="kit-box" aria-labelledby="g-wear">
             <h2 id="g-wear">Giyim</h2>
             <ol class="kit-items">
-              <li data-item="7"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3 3 6l2 4 2-1v12h10V9l2 1 2-4-6-3c-.5 2-5.5 2-6 0zM12 6v15"/></svg><span>Kamuflaj üst ve pantolon<small>Takım desenlerinden biri</small></span><em class="tag tag-req">Zorunlu</em></li>
-              <li data-item="8"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21v-5l-3-4 1.5-1.5L8 13V6a1 1 0 0 1 2 0v5V4.5a1 1 0 0 1 2 0V11V5.5a1 1 0 0 1 2 0V12V8a1 1 0 0 1 2 0v8l-2 5z"/></svg><span>Taktik eldiven<small>Parmak eklemi korumalı</small></span><em class="tag">Önerilen</em></li>
-              <li data-item="9"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v5m8-5v5M7 7h10v7a5 5 0 0 1-10 0zM8 19v3m8-3v3M9 11h6"/></svg><span>Dizlik<small>Harici veya pantolon içi</small></span><em class="tag">Önerilen</em></li>
-              <li data-item="10"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h6v9l6 3v5H5v-5l2-1zM5 17h14M7 7h6"/></svg><span>Bot<small>Bilek destekli, kaymaz taban</small></span><em class="tag tag-req">Zorunlu</em></li>
+              <li data-item="7"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3 3 6l2 5 2.5-1V21h9V10l2.5 1 2-5-5.5-3c-.8 1.6-2 2.3-3.5 2.3S9.3 4.6 8.5 3zM14 13.5h2.5V16H14zM12 5.3V21"/></svg><span>Kamuflaj üst ve pantolon<small>Takım desenlerinden biri</small></span><em class="tag tag-req">Zorunlu</em></li>
+              <li data-item="8"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21v-4.5L4.5 13a1.3 1.3 0 0 1 2-1.6L8 13V6a1.2 1.2 0 0 1 2.4 0v5V4.5a1.2 1.2 0 0 1 2.4 0V11V5.5a1.2 1.2 0 0 1 2.4 0v6V7.8a1.2 1.2 0 0 1 2.4 0V16l-1.6 5zM8 12.5h9.6M7 18.5h9.6"/></svg><span>Taktik eldiven<small>Parmak eklemi korumalı</small></span><em class="tag">Önerilen</em></li>
+              <li data-item="9"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v5m8-5v5M8 17v5m8-5v5M6.5 7h11v6.5a5.5 5.5 0 0 1-11 0zM6.5 10h11M9 13.5h6"/></svg><span>Dizlik<small>Harici veya pantolon içi</small></span><em class="tag">Önerilen</em></li>
+              <li data-item="10"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h6v10l5 2.5a2 2 0 0 1 1 1.8V19H4v-3.5l2-1.5zM4 19v2.5h16V19M8 6h3M8 9h3M8 12h3"/></svg><span>Bot<small>Bilek destekli, kaymaz taban</small></span><em class="tag tag-req">Zorunlu</em></li>
             </ol>
           </section>
 
           <section class="kit-box" aria-labelledby="g-field">
             <h2 id="g-field">İletişim ve saha</h2>
             <ol class="kit-items">
-              <li data-item="11"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h8v13H8zM10 8V3M10 12h4m-4 3h4m-4 3h4"/></svg><span>Telsiz ve PTT kulaklık<small>PMR446, takım kanalı oyun öncesi verilir</small></span><em class="tag tag-req">Zorunlu</em></li>
-              <li><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3m0 1h13l-3 4 3 4H5"/></svg><span>Ölü bezi<small>Kırmızı, cepte hazır</small></span><em class="tag tag-req">Zorunlu</em></li>
-              <li><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v13H4zM9 7V4h6v3M12 10.5v6m-3-3h6"/></svg><span>İlk yardım kiti<small>Gerçek IFAK ve turnike</small></span><em class="tag">Önerilen</em></li>
-              <li><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h7v6H3zM10 12h2M15 8l4-2M15 12h6M15 16l4 2"/></svg><span>Gece ışığı<small>Kırmızı ışıklı kafa lambası, IR strobe</small></span><em class="tag">Gece zorunlu</em></li>
+              <li data-item="11"><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1zM14 7V2M9.5 10h5v3.5h-5zM9.5 16.5h5M9.5 18.8h5M7 11H5.8v4H7"/></svg><span>Telsiz ve PTT kulaklık<small>PMR446, takım kanalı oyun öncesi verilir</small></span><em class="tag tag-req">Zorunlu</em></li>
+              <li><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 22V3M5 4c3-1.5 5 1.5 8 0s5-1 6 0v8c-1-1-3-1.5-6 0s-5-1.5-8 0"/></svg><span>Ölü bezi<small>Kırmızı, cepte hazır</small></span><em class="tag tag-req">Zorunlu</em></li>
+              <li><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v13H4zM9 7V4.5h6V7M12 10v7m-3.5-3.5h7"/></svg><span>İlk yardım kiti<small>Gerçek IFAK ve turnike</small></span><em class="tag">Önerilen</em></li>
+              <li><svg class="kit-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a6.5 6.5 0 1 0 13 0a6.5 6.5 0 1 0-13 0M3.3 10h12.4M14.5 8h3v4h-3zM18.5 8.5 22 6.5M18.5 11.5 22 13.5M18.5 10H22"/></svg><span>Gece ışığı<small>Kırmızı ışıklı kafa lambası, IR strobe</small></span><em class="tag">Gece zorunlu</em></li>
             </ol>
           </section>
         </div>

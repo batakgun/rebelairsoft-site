@@ -448,9 +448,9 @@
 .kit-brand > span:last-child { border-left: 2px solid var(--red, #dc4742); }
 
 /* ekipman satır ikonları (soldaki ilke ikonlarıyla aynı çizgi stili) */
-.kit-items li { grid-template-columns: 36px minmax(0, 1fr) auto; align-items: center; }
+.kit-items li { grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; }
 .kit-ico {
-  width: 36px; height: 36px; padding: 5px;
+  width: 40px; height: 40px; padding: 4px;
   border: 1px solid var(--rule);
   fill: none; stroke: var(--ink); stroke-width: 1.4;
   stroke-linejoin: round; stroke-linecap: round;
@@ -458,3 +458,37 @@
 }
 .kit-items li:has(.tag-req) .kit-ico { border-color: #dc474266; }
 .kit-items li.is-active .kit-ico { stroke: var(--red); border-color: var(--red); }
+
+/* başlık glitch: glitch.js rastgele aralıkla başlıktan iki dilim kesip kopyalarda kaydırır */
+.kit-sheet .kit-head h1.kit-ghost {
+  position: absolute;
+  margin: 0;
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* kafa detayı: görsel üstünde teknik şema etiketleri */
+.kit-callouts { position: relative; }
+.kit-callouts img { display: block; }
+.kit-callouts .co { position: absolute; top: var(--y); height: 0; border-top: 1px solid var(--red); pointer-events: none; }
+.kit-callouts .co-r { left: var(--x); right: 0; }
+.kit-callouts .co-l { left: 0; right: calc(100% - var(--x)); }
+.kit-callouts .co::before {
+  content: ""; position: absolute; top: -4px;
+  width: 7px; height: 7px; border: 1px solid var(--red); border-radius: 50%;
+  background: #000; box-shadow: 0 0 0 2px #dc474240;
+}
+.kit-callouts .co-r::before { left: -4px; }
+.kit-callouts .co-l::before { right: -4px; }
+.kit-callouts .co b {
+  position: absolute; bottom: 3px; white-space: nowrap;
+  padding: 2px 5px; background: #000000d9; border-left: 2px solid var(--red);
+  font: 600 9.5px/1.2 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--ink);
+}
+.kit-callouts .co-r b { right: 0; }
+.kit-callouts .co-l b { left: 0; }
+.kit-callouts .co-1 { --x: 44%; --y: 9%; }
+.kit-callouts .co-2 { --x: 46%; --y: 37%; }
+.kit-callouts .co-3 { --x: 77%; --y: 40%; }
+.kit-callouts .co-4 { --x: 18%; --y: 68%; }
