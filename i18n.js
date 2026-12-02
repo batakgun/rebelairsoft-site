@@ -390,6 +390,21 @@
     'Instagram’dan başvur': 'Apply on Instagram',
     'Bize yukarıdaki bilgilerle yazarsın.': 'You message us with the details above.',
 
+    'Güvenlik ve fair-play kurallarına koşulsuz uyulur.': 'Safety and fair-play rules are followed without exception.',
+    'Şartlar ve başvuru': 'Requirements & applying',
+
+    'Takım arkadaşlarına, kaptanlara, rakip oyunculara, arazi sahiplerine ve organizatörlere her zaman saygı gösterilir.': 'Teammates, captains, opposing players, field owners and organisers are always treated with respect.',
+    'Küfür, hakaret, aşağılama ve kışkırtıcı dil yasaktır; sahada da, takım gruplarında ve sosyal medyada da.': 'Swearing, insults, belittling and provocative language are banned: on the field, in team groups and on social media.',
+    'Takım içinde gruplaşma yapılmaz; hizip kurulmaz, üyeler birbirine karşı taraf toplanmaz.': 'No cliques within the team: no factions, and no rallying members against each other.',
+    'Hakaret, gruplaşma ve takım düzenini bozan davranışlar (dedikodu, kışkırtma, kararları takım dışında baltalama) ağır ihlaldir; kademeli yaptırım beklenmeden uzaklaştırma veya çıkarma ile sonuçlanabilir.': 'Insults, cliques and behaviour that disrupts team order (gossip, stirring up conflict, undermining decisions outside the team) are serious violations and can lead to suspension or removal without going through the staged sanctions.',
+
+    'Takımda komuta zinciri vardır. Görüş ve öneriler her zaman dinlenir; son kararı kaptanlar verir ve verilen karara herkes uyar. İtiraz sahada değil, oyundan sonra kaptana iletilir.': 'The team has a chain of command. Views and suggestions are always heard; the captains make the final call and everyone follows it. Objections are raised with a captain after the game, not on the field.',
+
+    'Kaptanlar, tüzükte yazmayan durumlarda ve kuralların uygulanmasında her zaman inisiyatif kullanabilir.': 'Captains may use their discretion at any time, in situations this charter does not cover and in applying its rules.',
+    'Kaptanlar, başvuruların değerlendirilmesinde ve şartların uygulanmasında inisiyatif kullanabilir.': 'The captains may use their discretion in assessing applications and applying the requirements.',
+
+    'Görevini yerine getirmeyen tim lideri veya oyuncu, kaptanların kararıyla görevinden alınır.': 'A team leader or player who fails in their duties is removed from that role by the captains’ decision.',
+
     // betiklerin ürettiği metinler
     'cevaplandı': 'answered',
     'alan eksik. İşaretli soruları tamamlayın.': 'answers missing. Complete the highlighted questions.',

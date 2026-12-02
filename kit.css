@@ -446,3 +446,15 @@
 
 /* iç bloklarda logo yok (üst menüde var): etiket kırmızı çizgiyle başlar */
 .kit-brand > span:last-child { border-left: 2px solid var(--red, #dc4742); }
+
+/* ekipman satır ikonları (soldaki ilke ikonlarıyla aynı çizgi stili) */
+.kit-items li { grid-template-columns: 36px minmax(0, 1fr) auto; align-items: center; }
+.kit-ico {
+  width: 36px; height: 36px; padding: 5px;
+  border: 1px solid var(--rule);
+  fill: none; stroke: var(--ink); stroke-width: 1.4;
+  stroke-linejoin: round; stroke-linecap: round;
+  transition: border-color .18s ease-out, stroke .18s ease-out;
+}
+.kit-items li:has(.tag-req) .kit-ico { border-color: #dc474266; }
+.kit-items li.is-active .kit-ico { stroke: var(--red); border-color: var(--red); }
